@@ -1,11 +1,11 @@
 # Guide Page Images
 
-Place repaired Campfire guide page images here instead of the repository root.
+Legacy folder for repaired guide page images that were kept out of the repository root.
 
 Recommended naming:
 
-- `campfire-00-intro.webp`
-- `campfire-01-event-info.webp`
-- `campfire-02-workshop.webp`
+- `summer-harvest-part-1-page-01.webp`
+- `summer-harvest-part-1-page-02.webp`
+- `summer-harvest-part-2-page-01.webp`
 
 Keep page images in section order so the reader pages can reference them cleanly.

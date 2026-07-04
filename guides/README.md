@@ -2,4 +2,4 @@
 
 Public guide pages are organized by event.
 
-- `campfire/` contains the current Campfire Event guide hub and all section pages.
+- `summer-harvest/` contains the current Summer Harvest Event guide.
