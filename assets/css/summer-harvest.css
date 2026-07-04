@@ -1,0 +1,76 @@
+.summer-harvest-logo {
+  position: relative;
+  z-index: 1;
+  display: block;
+  width: min(720px, 100%);
+  height: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 4px 0 rgba(0, 0, 0, .45));
+}
+
+.summer-harvest-thumb {
+  object-fit: contain;
+  object-position: center top;
+  background: #f7b867;
+}
+
+.summer-harvest-title {
+  display: grid;
+  justify-items: center;
+  gap: 12px;
+  padding: 28px;
+  text-align: center;
+}
+
+.summer-harvest-title .lead,
+.archive-note .lead {
+  position: relative;
+  z-index: 1;
+}
+
+.summer-harvest-page .article-body {
+  background: #f7b867;
+  padding: 18px;
+}
+
+.summer-harvest-page .guide-image {
+  background: #f7b867;
+}
+
+.summer-harvest-page .guide-image.landscape {
+  width: min(100%, 1040px);
+}
+
+.archive-card {
+  margin-top: 18px;
+}
+
+.event-guide-grid {
+  grid-template-columns: repeat(2, minmax(160px, 240px));
+  justify-content: center;
+}
+
+.archive-badge {
+  position: relative;
+  z-index: 1;
+  display: inline-block;
+  margin-bottom: 8px;
+  padding: 5px 9px;
+  border: 3px solid var(--gag-border-brown);
+  border-radius: 5px;
+  background: #5a2a10;
+  color: var(--gag-white);
+  font-size: 12px;
+  font-weight: 1000;
+  text-shadow: 0 2px 0 #000;
+}
+
+@media (max-width: 560px) {
+  .summer-harvest-title {
+    padding: 20px 14px;
+  }
+
+  .event-guide-grid {
+    grid-template-columns: minmax(180px, 280px);
+  }
+}
