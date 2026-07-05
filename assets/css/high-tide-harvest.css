@@ -1,4 +1,4 @@
-.summer-harvest-logo {
+.high-tide-harvest-logo {
   position: relative;
   z-index: 1;
   display: block;
@@ -8,13 +8,13 @@
   filter: drop-shadow(0 4px 0 rgba(0, 0, 0, .45));
 }
 
-.summer-harvest-thumb {
+.high-tide-harvest-thumb {
   object-fit: contain;
   object-position: center top;
   background: #f7b867;
 }
 
-.summer-harvest-title {
+.high-tide-harvest-title {
   display: grid;
   justify-items: center;
   gap: 12px;
@@ -22,22 +22,22 @@
   text-align: center;
 }
 
-.summer-harvest-title .lead,
+.high-tide-harvest-title .lead,
 .archive-note .lead {
   position: relative;
   z-index: 1;
 }
 
-.summer-harvest-page .article-body {
+.high-tide-harvest-page .article-body {
   background: #f7b867;
   padding: 18px;
 }
 
-.summer-harvest-page .guide-image {
+.high-tide-harvest-page .guide-image {
   background: #f7b867;
 }
 
-.summer-harvest-page .guide-image.landscape {
+.high-tide-harvest-page .guide-image.landscape {
   width: min(100%, 1040px);
 }
 
@@ -66,7 +66,7 @@
 }
 
 @media (max-width: 560px) {
-  .summer-harvest-title {
+  .high-tide-harvest-title {
     padding: 20px 14px;
   }
 

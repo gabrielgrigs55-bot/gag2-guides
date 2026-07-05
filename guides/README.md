@@ -2,4 +2,4 @@
 
 Public guide pages are organized by event.
 
-- `summer-harvest/` contains the current Summer Harvest Event guide.
+- `high-tide-harvest/` contains the current High Tide Harvest Event guide.
