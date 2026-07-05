@@ -11,7 +11,7 @@
 .high-tide-harvest-thumb {
   object-fit: contain;
   object-position: center top;
-  background: #f7b867;
+  background: #b9edf2;
 }
 
 .high-tide-harvest-title {
@@ -29,12 +29,12 @@
 }
 
 .high-tide-harvest-page .article-body {
-  background: #f7b867;
+  background: #7fd8e6;
   padding: 18px;
 }
 
 .high-tide-harvest-page .guide-image {
-  background: #f7b867;
+  background: #b9edf2;
 }
 
 .high-tide-harvest-page .guide-image.landscape {
